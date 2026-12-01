@@ -1,0 +1,83 @@
+<svg width="800" height="480" viewBox="0 0 800 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="480" rx="16" fill="#151515"/>
+  <rect x="1" y="1" width="798" height="478" rx="15" stroke="#303030" stroke-width="2"/>
+  
+  <defs>
+    <pattern id="grid-netflix" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#222222" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="barGrad1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DF8F73"/>
+      <stop offset="100%" stop-color="#8A4A35"/>
+    </linearGradient>
+    <linearGradient id="barGrad2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#555555"/>
+      <stop offset="100%" stop-color="#333333"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#grid-netflix)" opacity="0.6"/>
+
+  <!-- Top bar -->
+  <rect x="24" y="24" width="752" height="40" rx="8" fill="#1B1B1B" stroke="#2B2B2B"/>
+  <circle cx="48" cy="44" r="6" fill="#FF5F56"/>
+  <circle cx="68" cy="44" r="6" fill="#FFBD2E"/>
+  <circle cx="88" cy="44" r="6" fill="#27C93F"/>
+  <text x="116" y="48" fill="#888888" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="500">netflix_dataset_eda.ipynb // pandas • seaborn • matplotlib</text>
+  <rect x="650" y="32" width="110" height="24" rx="4" fill="rgba(223, 143, 115, 0.15)" stroke="#DF8F73" stroke-width="1"/>
+  <text x="664" y="48" fill="#DF8F73" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600">8,807 TITLES</text>
+
+  <!-- Left: Content Distribution Chart -->
+  <rect x="40" y="88" width="350" height="350" rx="12" fill="#1A1A1A" stroke="#303030"/>
+  <text x="64" y="124" fill="#F5F5F5" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="600">Movies vs TV Shows Ratio</text>
+  <text x="64" y="144" fill="#888888" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Global catalogue classification</text>
+
+  <!-- Donut Chart representation -->
+  <g transform="translate(140, 180)">
+    <!-- Movie Arc (70%) -->
+    <circle cx="75" cy="75" r="60" stroke="#DF8F73" stroke-width="26" fill="none" stroke-dasharray="263 377" stroke-dashoffset="0"/>
+    <!-- TV Show Arc (30%) -->
+    <circle cx="75" cy="75" r="60" stroke="#383838" stroke-width="26" fill="none" stroke-dasharray="114 377" stroke-dashoffset="-263"/>
+    <text x="75" y="72" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700">69.6%</text>
+    <text x="75" y="90" text-anchor="middle" fill="#888888" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11">Movies</text>
+  </g>
+
+  <!-- Legend -->
+  <rect x="64" y="360" width="12" height="12" rx="3" fill="#DF8F73"/>
+  <text x="86" y="371" fill="#CCCCCC" font-size="12" font-family="-apple-system, BlinkMacSystemFont, sans-serif">Movies (6,131 titles)</text>
+
+  <rect x="220" y="360" width="12" height="12" rx="3" fill="#383838"/>
+  <text x="242" y="371" fill="#888888" font-size="12" font-family="-apple-system, BlinkMacSystemFont, sans-serif">TV Shows (2,676 titles)</text>
+
+  <!-- Right: Key Findings & Bar Chart (Top Production Countries) -->
+  <rect x="410" y="88" width="350" height="350" rx="12" fill="#1A1A1A" stroke="#303030"/>
+  <text x="434" y="124" fill="#F5F5F5" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="600">Top Content Hubs</text>
+  <text x="434" y="144" fill="#888888" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Volume by production country</text>
+
+  <!-- Bars -->
+  <!-- USA -->
+  <text x="434" y="185" fill="#AAAAAA" font-size="11" font-family="-apple-system, BlinkMacSystemFont, sans-serif">United States</text>
+  <rect x="520" y="172" width="170" height="16" rx="4" fill="url(#barGrad1)"/>
+  <text x="698" y="185" fill="#DF8F73" font-size="11" font-family="monospace" font-weight="600">2,818</text>
+
+  <!-- India (Highlighted) -->
+  <text x="434" y="215" fill="#F5F5F5" font-size="11" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="600">India 🇮🇳</text>
+  <rect x="520" y="202" width="105" height="16" rx="4" fill="#DF8F73"/>
+  <text x="635" y="215" fill="#DF8F73" font-size="11" font-family="monospace" font-weight="700">972 (#2)</text>
+
+  <!-- UK -->
+  <text x="434" y="245" fill="#AAAAAA" font-size="11" font-family="-apple-system, BlinkMacSystemFont, sans-serif">United Kingdom</text>
+  <rect x="520" y="232" width="60" height="16" rx="4" fill="url(#barGrad2)"/>
+  <text x="590" y="245" fill="#888888" font-size="11" font-family="monospace">419</text>
+
+  <!-- Canada -->
+  <text x="434" y="275" fill="#AAAAAA" font-size="11" font-family="-apple-system, BlinkMacSystemFont, sans-serif">Canada</text>
+  <rect x="520" y="262" width="35" height="16" rx="4" fill="url(#barGrad2)"/>
+  <text x="565" y="275" fill="#888888" font-size="11" font-family="monospace">181</text>
+
+  <!-- Insights cards -->
+  <rect x="434" y="310" width="302" height="100" rx="8" fill="#151515" stroke="#2B2B2B"/>
+  <text x="450" y="335" fill="#DF8F73" font-size="11" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, sans-serif">KEY EDA DISCOVERIES</text>
+  <text x="450" y="358" fill="#CCCCCC" font-size="11" font-family="-apple-system, BlinkMacSystemFont, sans-serif">• Peak additions in 2019 (2,000+ releases in single year)</text>
+  <text x="450" y="378" fill="#CCCCCC" font-size="11" font-family="-apple-system, BlinkMacSystemFont, sans-serif">• TV-MA dominant rating (~36% of all media catalogued)</text>
+  <text x="450" y="398" fill="#CCCCCC" font-size="11" font-family="-apple-system, BlinkMacSystemFont, sans-serif">• ~68% of TV series restricted to 1 single season</text>
+</svg>
